@@ -1,0 +1,106 @@
+[
+  {
+    "company": "PT Sinergi Karya Solusindo",
+    "position": "Odoo Lead Engineer & Project Manager",
+    "period": "2024 — Present",
+    "location": null,
+    "responsibilities": [
+      {
+        "en": "Lead Odoo analysis, development, and implementation.",
+        "id": "Memimpin analisis, pengembangan, dan implementasi Odoo."
+      },
+      {
+        "en": "Manage schedules and task allocation across the technical team.",
+        "id": "Mengelola jadwal dan pembagian tugas tim teknis."
+      },
+      {
+        "en": "Align ERP priorities and technology roadmaps with stakeholders.",
+        "id": "Menyelaraskan prioritas ERP dan roadmap bersama stakeholder."
+      }
+    ],
+    "projects": [],
+    "achievements": [],
+    "stack": [
+      "Odoo",
+      "Python",
+      "PostgreSQL"
+    ],
+    "source": "2026 resume"
+  },
+  {
+    "company": "PT Global Service Indonesia (United Tractors)",
+    "position": "IT Department Head",
+    "period": "2020 — 2024",
+    "location": null,
+    "responsibilities": [
+      {
+        "en": "Lead ERP analysis, development, and implementation activities.",
+        "id": "Memimpin analisis, pengembangan, dan implementasi ERP."
+      },
+      {
+        "en": "Manage developer workloads and technical priorities.",
+        "id": "Mengelola beban kerja developer dan prioritas teknis."
+      },
+      {
+        "en": "Coordinate technology roadmaps and business system requirements.",
+        "id": "Mengoordinasikan roadmap teknologi dan kebutuhan sistem bisnis."
+      }
+    ],
+    "projects": [],
+    "achievements": [],
+    "stack": [
+      "Odoo",
+      "Python",
+      "PostgreSQL"
+    ],
+    "source": "2026 resume"
+  },
+  {
+    "company": "PT Global Mediacom (MNC Innovation Center)",
+    "position": "Senior Odoo Developer",
+    "period": "2019 — 2020",
+    "location": null,
+    "responsibilities": [
+      {
+        "en": "Analyze requirements and develop customized Odoo modules.",
+        "id": "Menganalisis kebutuhan dan mengembangkan modul Odoo."
+      },
+      {
+        "en": "Integrate external applications and support existing systems.",
+        "id": "Mengintegrasikan aplikasi eksternal dan mendukung sistem yang berjalan."
+      }
+    ],
+    "projects": [],
+    "achievements": [],
+    "stack": [
+      "Odoo",
+      "Python",
+      "PostgreSQL"
+    ],
+    "source": "2026 resume"
+  },
+  {
+    "company": "PT Agroboga Utama",
+    "position": "Senior Odoo Developer",
+    "period": "2017 — 2019",
+    "location": null,
+    "responsibilities": [
+      {
+        "en": "Develop and implement Odoo modules for business needs.",
+        "id": "Mengembangkan dan mengimplementasikan modul Odoo untuk kebutuhan bisnis."
+      },
+      {
+        "en": "Integrate applications and maintain ERP systems.",
+        "id": "Mengintegrasikan aplikasi dan memelihara sistem ERP."
+      }
+    ],
+    "projects": [],
+    "achievements": [],
+    "stack": [
+      "Odoo",
+      "Python",
+      "PostgreSQL"
+    ],
+    "source": "2026 resume"
+  }
+]

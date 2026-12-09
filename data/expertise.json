@@ -1,0 +1,124 @@
+[
+  {
+    "title": {
+      "en": "ERP & Business Solutions",
+      "id": "Solusi ERP & Bisnis"
+    },
+    "icon": "layers",
+    "skills": [
+      "Odoo Community",
+      "Odoo Enterprise",
+      "ERP Implementation",
+      "Business Process Mapping",
+      "Functional Solution Design",
+      "Gap Analysis",
+      "ERP Migration"
+    ],
+    "note": {
+      "en": "Focus areas from the portfolio brief; individual proficiency is not rated.",
+      "id": "Area fokus dari brief portfolio; tingkat kemampuan tidak dinilai."
+    }
+  },
+  {
+    "title": {
+      "en": "Project Management",
+      "id": "Manajemen Proyek"
+    },
+    "icon": "briefcase-business",
+    "skills": [
+      "Project Planning",
+      "Scope Management",
+      "Resource Planning",
+      "Risk Management",
+      "Stakeholder Management",
+      "Agile & Scrum",
+      "UAT Management",
+      "Go-Live Preparation"
+    ],
+    "note": {
+      "en": "Focus areas from the portfolio brief; individual proficiency is not rated.",
+      "id": "Area fokus dari brief portfolio; tingkat kemampuan tidak dinilai."
+    }
+  },
+  {
+    "title": {
+      "en": "System Analysis & Architecture",
+      "id": "Analisis & Arsitektur Sistem"
+    },
+    "icon": "network",
+    "skills": [
+      "Business Requirement Document",
+      "Functional Specification",
+      "Technical Design Document",
+      "Solution Architecture",
+      "Database Design",
+      "System Integration",
+      "API Design"
+    ],
+    "note": {
+      "en": "Focus areas from the portfolio brief; individual proficiency is not rated.",
+      "id": "Area fokus dari brief portfolio; tingkat kemampuan tidak dinilai."
+    }
+  },
+  {
+    "title": {
+      "en": "Software Development",
+      "id": "Pengembangan Software"
+    },
+    "icon": "code-xml",
+    "skills": [
+      "Python",
+      "Odoo Framework",
+      "PostgreSQL",
+      "XML",
+      "JavaScript",
+      "OWL Framework",
+      "REST API",
+      "Git"
+    ],
+    "note": {
+      "en": "Focus areas from the portfolio brief; individual proficiency is not rated.",
+      "id": "Area fokus dari brief portfolio; tingkat kemampuan tidak dinilai."
+    }
+  },
+  {
+    "title": {
+      "en": "Infrastructure & DevOps",
+      "id": "Infrastruktur & DevOps"
+    },
+    "icon": "server",
+    "skills": [
+      "Linux",
+      "Docker",
+      "PostgreSQL Administration",
+      "Grafana",
+      "Infrastructure Monitoring",
+      "Performance Optimization",
+      "CI/CD",
+      "GitLab & Gitea"
+    ],
+    "note": {
+      "en": "Focus areas from the portfolio brief; individual proficiency is not rated.",
+      "id": "Area fokus dari brief portfolio; tingkat kemampuan tidak dinilai."
+    }
+  },
+  {
+    "title": {
+      "en": "AI & Automation",
+      "id": "AI & Otomatisasi"
+    },
+    "icon": "sparkles",
+    "skills": [
+      "AI Integration",
+      "LLM API Integration",
+      "Intelligent Document Processing",
+      "OCR",
+      "Workflow Automation",
+      "AI-Assisted Development"
+    ],
+    "note": {
+      "en": "Focus areas from the portfolio brief; individual proficiency is not rated.",
+      "id": "Area fokus dari brief portfolio; tingkat kemampuan tidak dinilai."
+    }
+  }
+]

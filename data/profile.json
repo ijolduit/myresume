@@ -1,0 +1,29 @@
+{
+  "name": "Sabekti Anggara",
+  "title": "ERP & Enterprise Solution Professional",
+  "secondary": "Odoo Technical Lead | Senior System Analyst | ERP Project Manager",
+  "location": "South Tangerang, Banten, Indonesia",
+  "email": "sabekti.anggara@gmail.com",
+  "socials": [],
+  "languages": {
+    "en": "Indonesian & English",
+    "id": "Bahasa Indonesia & Bahasa Inggris"
+  },
+  "availability": {
+    "en": "Please contact me to discuss opportunities.",
+    "id": "Hubungi saya untuk mendiskusikan peluang."
+  },
+  "interests": {
+    "en": "Enterprise systems, business process improvement, and technology leadership.",
+    "id": "Sistem enterprise, perbaikan proses bisnis, dan kepemimpinan teknologi."
+  },
+  "summary": {
+    "en": "ERP professional with 9+ years of experience in Odoo development, implementation, business and system analysis, and technical team leadership. I connect business requirements with practical architecture and dependable delivery across accounting, retail, operations, HRIS, and inventory.",
+    "id": "Profesional ERP dengan pengalaman lebih dari 9 tahun dalam pengembangan dan implementasi Odoo, analisis bisnis dan sistem, serta kepemimpinan tim teknis. Saya menghubungkan kebutuhan bisnis dengan arsitektur praktis dan delivery yang andal di bidang akuntansi, retail, operasional, HRIS, dan inventori."
+  },
+  "resume": "assets/documents/resume.pdf",
+  "education": [],
+  "training": [],
+  "source": "Supplied 2026 resume; job periods reproduced as stated.",
+  "productionUrl": null
+}

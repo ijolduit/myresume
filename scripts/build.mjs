@@ -1,0 +1,11 @@
+import {existsSync, mkdirSync, cpSync, rmSync, copyFileSync, readFileSync, writeFileSync} from 'node:fs';
+import {spawnSync} from 'node:child_process';
+if (!existsSync('node_modules/tailwindcss/lib/cli.js')) throw Error('Install dependencies with npm install before production build.');
+const result = spawnSync(process.execPath, ['node_modules/tailwindcss/lib/cli.js','-i','src/input.css','-o','assets/css/styles.css','--minify'], {stdio:'inherit'});
+if (result.status !== 0) process.exit(result.status || 1);
+mkdirSync('assets/js/vendor',{recursive:true});
+copyFileSync('node_modules/lucide/dist/umd/lucide.js','assets/js/vendor/lucide.js');
+rmSync('dist',{recursive:true,force:true}); mkdirSync('dist');
+for (const f of ['index.html','project.html','404.html','robots.txt','assets','data']) cpSync(f,`dist/${f}`,{recursive:true});
+for (const file of ['dist/index.html','dist/project.html']) writeFileSync(file,readFileSync(file,'utf8').replace('<script type="module" src="assets/js/main.js">','<script defer src="assets/js/vendor/lucide.js"></script><script type="module" src="assets/js/main.js">'));
+console.log('Production website built in dist/');

@@ -1,0 +1,365 @@
+[
+  {
+    "id": "sinerka-rekrut",
+    "title": "Sinerka Rekrut",
+    "category": "HRIS",
+    "categories": [
+      "HRIS",
+      "System Architecture"
+    ],
+    "description": {
+      "en": "An Odoo-based HR platform connecting recruitment and the employee lifecycle, from organization and manpower planning to time management, payroll, performance, and reporting.",
+      "id": "Platform HR berbasis Odoo yang menghubungkan rekrutmen dan seluruh siklus karyawan, dari organisasi dan perencanaan tenaga kerja hingga pengelolaan waktu kerja, payroll, kinerja, dan pelaporan."
+    },
+    "status": null,
+    "role": null,
+    "industry": "Human resources",
+    "scope": [
+      {
+        "en": "Organization",
+        "id": "Organisasi"
+      },
+      {
+        "en": "Manpower Planning",
+        "id": "Perencanaan Tenaga Kerja"
+      },
+      {
+        "en": "Employee Management",
+        "id": "Manajemen Karyawan"
+      },
+      {
+        "en": "Recruitment",
+        "id": "Rekrutmen"
+      },
+      {
+        "en": "Work Schedule",
+        "id": "Jadwal Kerja"
+      },
+      {
+        "en": "Attendance",
+        "id": "Kehadiran"
+      },
+      {
+        "en": "Leave",
+        "id": "Cuti"
+      },
+      {
+        "en": "Overtime",
+        "id": "Lembur"
+      },
+      {
+        "en": "Payroll, PPh 21, BPJS & THR",
+        "id": "Payroll, PPh 21, BPJS & THR"
+      },
+      {
+        "en": "Expense & Reimbursement",
+        "id": "Biaya & Reimbursement"
+      },
+      {
+        "en": "Performance & Appraisal",
+        "id": "Kinerja & Penilaian"
+      },
+      {
+        "en": "Career Management",
+        "id": "Manajemen Karier"
+      },
+      {
+        "en": "Reporting & Analytics",
+        "id": "Pelaporan & Analitik"
+      }
+    ],
+    "stack": [
+      "Odoo",
+      "Python",
+      "PostgreSQL"
+    ],
+    "thumbnail": "assets/images/products/sinerka-rekrut/cover.webp",
+    "gallery": [
+      {
+        "src": "assets/images/products/sinerka-rekrut/cover.webp",
+        "caption": {
+          "en": "Sinerka Rekrut overview ? supplied product presentation, not implementation evidence.",
+          "id": "Ringkasan Sinerka Rekrut ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/vision.webp",
+        "caption": {
+          "en": "Product vision ? supplied product presentation, not implementation evidence.",
+          "id": "Visi produk ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/overview.webp",
+        "caption": {
+          "en": "Product overview and employee lifecycle ? supplied product presentation, not implementation evidence.",
+          "id": "Ringkasan produk dan siklus karyawan ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/modules.webp",
+        "caption": {
+          "en": "Thirteen core HR modules ? supplied product presentation, not implementation evidence.",
+          "id": "Tiga belas modul utama HR ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/employee.webp",
+        "caption": {
+          "en": "Employee management ? supplied product presentation, not implementation evidence.",
+          "id": "Manajemen karyawan ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/profile.webp",
+        "caption": {
+          "en": "Centralized employee profile ? supplied product presentation, not implementation evidence.",
+          "id": "Profil karyawan terpusat ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/time.webp",
+        "caption": {
+          "en": "Work schedule and time management ? supplied product presentation, not implementation evidence.",
+          "id": "Jadwal dan pengelolaan waktu kerja ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/payroll.webp",
+        "caption": {
+          "en": "Payroll and Indonesian requirements ? supplied product presentation, not implementation evidence.",
+          "id": "Payroll dan kebutuhan Indonesia ? materi presentasi produk, bukan bukti implementasi."
+        }
+      }
+    ],
+    "caseStudy": {
+      "process": {
+        "en": "The product presentation connects manpower planning, recruitment, applicant selection, hiring and onboarding with employee master data, work schedules, attendance, leave and overtime, payroll, performance, career development, and separation.",
+        "id": "Materi produk menghubungkan perencanaan tenaga kerja, rekrutmen, seleksi pelamar, hiring dan onboarding dengan data induk karyawan, jadwal kerja, kehadiran, cuti dan lembur, payroll, kinerja, pengembangan karier, hingga akhir hubungan kerja."
+      }
+    },
+    "documents": [],
+    "videos": [],
+    "source": {
+      "en": "Sinerka Rekrut product presentation supplied by the owner (COVER, 2, 3, 4, 5, 7, 8, 9). Feature descriptions reflect the presentation; implementation status and personal contribution remain unconfirmed.",
+      "id": "Presentasi produk Sinerka Rekrut dari pemilik (COVER, 2, 3, 4, 5, 7, 8, 9). Deskripsi fitur mengikuti materi; status implementasi dan kontribusi pribadi belum dikonfirmasi."
+    },
+    "architectureImage": "assets/images/projects/sinerka-rekrut.svg"
+  },
+  {
+    "id": "e-procurement",
+    "title": "E-Procurement & Vendor Portal",
+    "category": "Procurement",
+    "categories": [
+      "Procurement",
+      "System Architecture"
+    ],
+    "description": {
+      "en": "A connected procurement journey, from vendor onboarding to purchase integration.",
+      "id": "Proses pengadaan terhubung, dari pendaftaran vendor hingga integrasi pembelian."
+    },
+    "status": null,
+    "role": null,
+    "industry": "Procurement",
+    "scope": [
+      "Vendor Registration",
+      "Vendor Qualification",
+      "Tender Management",
+      "Bid Submission",
+      "Bid Evaluation",
+      "Negotiation",
+      "Award Management",
+      "Purchase Integration"
+    ],
+    "stack": [
+      "Odoo",
+      "Python",
+      "PostgreSQL"
+    ],
+    "thumbnail": "assets/images/projects/e-procurement.svg",
+    "gallery": [
+      {
+        "src": "assets/images/projects/e-procurement.svg",
+        "caption": {
+          "en": "Illustrative solution blueprint — not a production screenshot.",
+          "id": "Ilustrasi blueprint solusi — bukan screenshot produksi."
+        }
+      }
+    ],
+    "caseStudy": {},
+    "documents": [],
+    "videos": []
+  },
+  {
+    "id": "ai-documents",
+    "title": "AI Document Processing",
+    "category": "Artificial Intelligence",
+    "categories": [
+      "Artificial Intelligence",
+      "System Architecture"
+    ],
+    "description": {
+      "en": "Exploring intelligent extraction and validation for enterprise documents.",
+      "id": "Eksplorasi ekstraksi dan validasi cerdas untuk dokumen enterprise."
+    },
+    "status": null,
+    "role": null,
+    "industry": "Cross-industry",
+    "scope": [
+      "AI OCR",
+      "Vendor Bill Extraction",
+      "Vendor Quotation Processing",
+      "Structured Data Extraction",
+      "Vendor Matching",
+      "Product Matching",
+      "Purchase Order Matching",
+      "Document Validation"
+    ],
+    "stack": [
+      "Python",
+      "OCR",
+      "LLM integration"
+    ],
+    "thumbnail": "assets/images/projects/ai-documents.svg",
+    "gallery": [
+      {
+        "src": "assets/images/projects/ai-documents.svg",
+        "caption": {
+          "en": "Illustrative solution blueprint — not a production screenshot.",
+          "id": "Ilustrasi blueprint solusi — bukan screenshot produksi."
+        }
+      }
+    ],
+    "caseStudy": {},
+    "documents": [],
+    "videos": []
+  },
+  {
+    "id": "erp-migration",
+    "title": "Enterprise ERP Migration",
+    "category": "Migration",
+    "categories": [
+      "Migration",
+      "System Architecture"
+    ],
+    "description": {
+      "en": "A structured approach to moving enterprise systems with business continuity in mind.",
+      "id": "Pendekatan terstruktur untuk migrasi sistem enterprise dengan mempertimbangkan kelangsungan bisnis."
+    },
+    "status": null,
+    "role": null,
+    "industry": "Cross-industry",
+    "scope": [
+      "Existing System Assessment",
+      "Migration Architecture",
+      "Database Migration",
+      "Custom Module Migration",
+      "Integration Testing",
+      "User Acceptance Testing",
+      "Cutover Strategy"
+    ],
+    "stack": [
+      "Odoo",
+      "PostgreSQL",
+      "Python"
+    ],
+    "thumbnail": "assets/images/projects/erp-migration.svg",
+    "gallery": [
+      {
+        "src": "assets/images/projects/erp-migration.svg",
+        "caption": {
+          "en": "Illustrative solution blueprint — not a production screenshot.",
+          "id": "Ilustrasi blueprint solusi — bukan screenshot produksi."
+        }
+      }
+    ],
+    "caseStudy": {},
+    "documents": [],
+    "videos": []
+  },
+  {
+    "id": "erp-monitoring",
+    "title": "ERP Infrastructure Monitoring",
+    "category": "Infrastructure",
+    "categories": [
+      "Infrastructure",
+      "System Architecture"
+    ],
+    "description": {
+      "en": "Observability concepts for reliable ERP operations and database performance.",
+      "id": "Konsep observabilitas untuk operasional ERP dan performa database yang andal."
+    },
+    "status": null,
+    "role": null,
+    "industry": "Infrastructure",
+    "scope": [
+      "Grafana Dashboard",
+      "PostgreSQL Monitoring",
+      "Query Performance Analysis",
+      "Database Health Monitoring",
+      "Infrastructure Observability"
+    ],
+    "stack": [
+      "Grafana",
+      "PostgreSQL",
+      "Linux"
+    ],
+    "thumbnail": "assets/images/projects/erp-monitoring.svg",
+    "gallery": [
+      {
+        "src": "assets/images/projects/erp-monitoring.svg",
+        "caption": {
+          "en": "Illustrative solution blueprint — not a production screenshot.",
+          "id": "Ilustrasi blueprint solusi — bukan screenshot produksi."
+        }
+      }
+    ],
+    "caseStudy": {},
+    "documents": [],
+    "videos": []
+  },
+  {
+    "id": "liner-agency",
+    "title": "Marine Business",
+    "category": "ERP Implementation",
+    "categories": [
+      "ERP Implementation",
+      "System Architecture"
+    ],
+    "description": {
+      "en": "An ERP solution outline for marine business operations, connecting bookings, shipments, container management, billing, commissions, and financial statements.",
+      "id": "Rancangan solusi ERP untuk operasional bisnis maritim yang menghubungkan pemesanan, pengiriman, pengelolaan kontainer, penagihan, komisi, dan laporan tagihan."
+    },
+    "status": null,
+    "role": null,
+    "industry": "Maritime & Shipping",
+    "scope": [
+      "Business Process Assessment",
+      "Booking Management",
+      "Shipment Management",
+      "Container Management",
+      "Billing",
+      "Commission",
+      "Statement of Account",
+      "ERP Architecture Improvement"
+    ],
+    "stack": [
+      "Odoo",
+      "Python",
+      "PostgreSQL"
+    ],
+    "thumbnail": "assets/images/projects/liner-agency.svg",
+    "gallery": [
+      {
+        "src": "assets/images/projects/liner-agency.svg",
+        "caption": {
+          "en": "Illustrative solution blueprint — not a production screenshot.",
+          "id": "Ilustrasi blueprint solusi — bukan screenshot produksi."
+        }
+      }
+    ],
+    "caseStudy": {},
+    "documents": [],
+    "videos": []
+  }
+]

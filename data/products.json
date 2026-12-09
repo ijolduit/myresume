@@ -1,0 +1,164 @@
+[
+  {
+    "projectId": "sinerka-rekrut",
+    "title": "Sinerka Rekrut",
+    "description": {
+      "en": "An Odoo-based HR platform connecting recruitment and the employee lifecycle, from organization and manpower planning to time management, payroll, performance, and reporting.",
+      "id": "Platform HR berbasis Odoo yang menghubungkan rekrutmen dan seluruh siklus karyawan, dari organisasi dan perencanaan tenaga kerja hingga pengelolaan waktu kerja, payroll, kinerja, dan pelaporan."
+    },
+    "features": [
+      {
+        "en": "Organization, manpower & recruitment",
+        "id": "Organisasi, tenaga kerja & rekrutmen"
+      },
+      {
+        "en": "Employee data & contract management",
+        "id": "Data karyawan & manajemen kontrak"
+      },
+      {
+        "en": "Work schedules, attendance, leave & overtime",
+        "id": "Jadwal kerja, kehadiran, cuti & lembur"
+      },
+      {
+        "en": "Payroll, PPh 21, BPJS & THR",
+        "id": "Payroll, PPh 21, BPJS & THR"
+      },
+      {
+        "en": "Expense, performance, career & reporting",
+        "id": "Biaya, kinerja, karier & pelaporan"
+      }
+    ],
+    "industry": "Human resources",
+    "stack": [
+      "Odoo",
+      "Python",
+      "PostgreSQL"
+    ],
+    "status": null,
+    "logo": "assets/images/products/sinerka-rekrut/cover.webp",
+    "gallery": [
+      {
+        "src": "assets/images/products/sinerka-rekrut/cover.webp",
+        "caption": {
+          "en": "Sinerka Rekrut overview ? supplied product presentation, not implementation evidence.",
+          "id": "Ringkasan Sinerka Rekrut ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/vision.webp",
+        "caption": {
+          "en": "Product vision ? supplied product presentation, not implementation evidence.",
+          "id": "Visi produk ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/overview.webp",
+        "caption": {
+          "en": "Product overview and employee lifecycle ? supplied product presentation, not implementation evidence.",
+          "id": "Ringkasan produk dan siklus karyawan ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/modules.webp",
+        "caption": {
+          "en": "Thirteen core HR modules ? supplied product presentation, not implementation evidence.",
+          "id": "Tiga belas modul utama HR ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/employee.webp",
+        "caption": {
+          "en": "Employee management ? supplied product presentation, not implementation evidence.",
+          "id": "Manajemen karyawan ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/profile.webp",
+        "caption": {
+          "en": "Centralized employee profile ? supplied product presentation, not implementation evidence.",
+          "id": "Profil karyawan terpusat ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/time.webp",
+        "caption": {
+          "en": "Work schedule and time management ? supplied product presentation, not implementation evidence.",
+          "id": "Jadwal dan pengelolaan waktu kerja ? materi presentasi produk, bukan bukti implementasi."
+        }
+      },
+      {
+        "src": "assets/images/products/sinerka-rekrut/payroll.webp",
+        "caption": {
+          "en": "Payroll and Indonesian requirements ? supplied product presentation, not implementation evidence.",
+          "id": "Payroll dan kebutuhan Indonesia ? materi presentasi produk, bukan bukti implementasi."
+        }
+      }
+    ],
+    "source": {
+      "en": "Sinerka Rekrut product presentation supplied by the owner (COVER, 2, 3, 4, 5, 7, 8, 9). Feature descriptions reflect the presentation; implementation status and personal contribution remain unconfirmed.",
+      "id": "Presentasi produk Sinerka Rekrut dari pemilik (COVER, 2, 3, 4, 5, 7, 8, 9). Deskripsi fitur mengikuti materi; status implementasi dan kontribusi pribadi belum dikonfirmasi."
+    }
+  },
+  {
+    "projectId": "e-procurement",
+    "title": "E-Procurement & Vendor Portal",
+    "description": {
+      "en": "A connected procurement journey, from vendor onboarding to purchase integration.",
+      "id": "Proses pengadaan terhubung, dari pendaftaran vendor hingga integrasi pembelian."
+    },
+    "features": [
+      "Vendor Registration",
+      "Vendor Qualification",
+      "Tender Management",
+      "Bid Submission"
+    ],
+    "industry": "Procurement",
+    "stack": [
+      "Odoo",
+      "Python",
+      "PostgreSQL"
+    ],
+    "status": null,
+    "logo": "assets/images/projects/e-procurement.svg",
+    "gallery": [
+      {
+        "src": "assets/images/projects/e-procurement.svg",
+        "caption": {
+          "en": "Illustrative solution blueprint — not a production screenshot.",
+          "id": "Ilustrasi blueprint solusi — bukan screenshot produksi."
+        }
+      }
+    ]
+  },
+  {
+    "projectId": "ai-documents",
+    "title": "AI Document Processing",
+    "description": {
+      "en": "Exploring intelligent extraction and validation for enterprise documents.",
+      "id": "Eksplorasi ekstraksi dan validasi cerdas untuk dokumen enterprise."
+    },
+    "features": [
+      "AI OCR",
+      "Vendor Bill Extraction",
+      "Vendor Quotation Processing",
+      "Structured Data Extraction"
+    ],
+    "industry": "Cross-industry",
+    "stack": [
+      "Python",
+      "OCR",
+      "LLM integration"
+    ],
+    "status": null,
+    "logo": "assets/images/projects/ai-documents.svg",
+    "gallery": [
+      {
+        "src": "assets/images/projects/ai-documents.svg",
+        "caption": {
+          "en": "Illustrative solution blueprint — not a production screenshot.",
+          "id": "Ilustrasi blueprint solusi — bukan screenshot produksi."
+        }
+      }
+    ]
+  }
+]
